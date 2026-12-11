@@ -24,4 +24,4 @@ The first migration bootstraps an example embedding model and **1536** dimension
 - The demo excludes unknown classifications rather than assuming access. The visibility ordering and topic-wide precedence are examples requiring approval. No security or legal conclusion is implied by a passing test.
 
 ## License
-Apache-2.0, copyright 2026 Arthit Pukhampuang. See LICENSE and NOTICE. Apache-2.0 contains a patent grant; review its implications with counsel before public release. This license applies to this repository, not automatically to other material.
+Apache-2.0, copyright 2026 Arthit Pukhampuang. See LICENSE and NOTICE. Apache-2.0 contains a patent pending; review its implications with counsel before public release. This license applies to this repository, not automatically to other material.
